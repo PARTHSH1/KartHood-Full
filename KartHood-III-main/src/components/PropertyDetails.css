@@ -1,0 +1,237 @@
+.property-details {
+  min-height: 100vh;
+  padding: 28px;
+  background: #f4f7f6;
+  color: #17212b;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.property-detail-state {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #f4f7f6;
+  text-align: center;
+  color: #17212b;
+}
+
+.property-detail-state button,
+.property-detail-back,
+.property-detail-actions button {
+  min-height: 42px;
+  border-radius: 8px;
+  border: 1px solid #c8d5d0;
+  padding: 0 14px;
+  background: #ffffff;
+  color: #0f766e;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.property-detail-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.property-detail-hero {
+  width: min(1180px, 100%);
+  margin: 0 auto 18px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(330px, 0.65fr);
+  gap: 18px;
+}
+
+.property-detail-media,
+.property-detail-summary,
+.property-detail-card {
+  background: #ffffff;
+  border: 1px solid #dfe7e4;
+  border-radius: 8px;
+}
+
+.property-detail-media {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+}
+
+.property-detail-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.property-detail-status {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 8px 11px;
+  border-radius: 999px;
+  background: #0f766e;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+
+.property-detail-status.sold {
+  background: #9f2f2f;
+}
+
+.property-detail-summary {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.property-detail-eyebrow {
+  margin: 0 0 10px;
+  color: #0f766e;
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.property-detail-summary h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.property-detail-summary p {
+  color: #586978;
+  line-height: 1.55;
+}
+
+.property-detail-price {
+  margin: 8px 0 18px;
+  color: #0f766e;
+  font-size: 1.7rem;
+  font-weight: 900;
+}
+
+.property-detail-actions {
+  margin-top: auto;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.property-detail-actions button:first-child {
+  background: #0f766e;
+  color: #ffffff;
+  border-color: #0f766e;
+}
+
+.property-detail-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.property-detail-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.property-detail-actions .saved {
+  color: #d43c4f;
+}
+
+.property-detail-grid {
+  width: min(1180px, 100%);
+  margin: 0 auto 18px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.property-detail-card {
+  width: min(1180px, 100%);
+  margin: 0 auto 18px;
+  padding: 22px;
+}
+
+.property-detail-card h2 {
+  margin: 0 0 16px;
+  font-size: 1.15rem;
+}
+
+.property-detail-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.property-detail-facts span {
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px;
+  background: #f4f7f6;
+  border: 1px solid #e3ebe8;
+  border-radius: 8px;
+  color: #354650;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.property-detail-contact p {
+  margin: 0 0 10px;
+  color: #50616f;
+}
+
+.property-detail-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.property-detail-tags span {
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: #edf6f3;
+  color: #0f5d55;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+
+.property-detail-muted {
+  margin: 0;
+  color: #647482;
+}
+
+@media (max-width: 900px) {
+  .property-detail-hero,
+  .property-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .property-details {
+    padding: 16px;
+  }
+
+  .property-detail-summary,
+  .property-detail-card {
+    padding: 18px;
+  }
+
+  .property-detail-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .property-detail-actions button {
+    flex: 1;
+  }
+}

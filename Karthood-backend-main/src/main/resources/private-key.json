@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "karthood-app",
+  "private_key_id": "47efa149b58d1d19dda048b74fae205ef27955af",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCbyWNYQtFmMmJo\nOqs0Lh82Df5J4ZRA5FU6WU1EbBWqrmVe0WYb/aYfK4Iek2/LeI5iQ9Y0tSe9SX4n\n+13woHtBP41C8oKe0z7JXvLp0kop2pl+ep/9TfFGlIH3mtbkfyjeNo+A0wjW26NH\n0ykRP0OPtKRkHzSVTxBdAQSopd6I8BlZbee1lvjhXKFQ/YBJ6P7mW9jw3RGdJGoB\npmMjLTVDv7fpzlrUpuYamGrjU8gE8l7Mszyy/IhA5GcKVWLCARlM74Wxlq6nlNni\n8CLYBaDAqQchb736WqDNdQubQ4wvH3gExnRFUFzshH8YaaqHgYqHm6sVYvvF1bvI\nxlNGWwinAgMBAAECggEABGv98hZlCfwqIObXzzGNjAo8cO2cBXXo5jDjHMSr0ZFr\nqfpSZj7+RR1sbxO+QgDYNPltJ649d4XFGyHRmi/j77rIqeEz5fAwp9fJfoUluvRl\nrcDE48eF+3vhohz20CHv3G061R91I8W0mvUaa4JN/gYH/ua7DMKwWZ0N/DKt4CZT\nkIz9shjYr5AVOPvmZv766+e/pqYncS0JCVpzgRNlGRSaS+IOyUz8LmliQMTw2PEj\nlGGg+ZCMdwGuN3bXLl06V44zV2w99edJpcUAio5jUzybT942hqhIAjYNx2HOKNh7\n1IbokMF9fvE0a+fHMhbJOB7WT8pHZKvcM44j0fP1IQKBgQDOKiaNOo15wJc6zCWc\npDR3cG1QfggaGa0eyOhKnFcq+J6QabqwB2anDWif745O2/ym9diTfnRxRYeC2Bov\n+FesqerTlCMdKXyYer2ii7v6VuMElMd+IN3/6NqQRhVlq0q74dgJIy7oIVhbr2Bs\nS/2f08S6FyLiZ+WvEgOcaj+osQKBgQDBccFOOGjejVt2gEj1m3DxFfI6K7ymk0gW\nrhetokOIs1I7ja4RHSgmzaqRbwY8Gb2wsasM8+p71fAWDLVQ19zoMae78Bgi2piU\nKeBTtwkDP3qE1mBprR4FCjFJZj9OTrs8wReb7KTgNw1mKw1ioyxEB86uBhGH6O0Y\nN3+BF8Ec1wKBgGZh5FdKdqu6CuA2NY9+tFeES6UnkZp0mdap60HyNg+u+/+3ofB9\nHGtla0nRy5g6A1RezrkgmW8PGmbOLuMXr2Kd13JPJMj8q1WFztsEDcwajg7eW9u1\nMso9txzi0Ql2cVywoXqYMFkzBhAyHe5qJn/SyOWpS7en5RZ2Gbj5wrdhAoGAHKDc\nLdpVUtJyvcfghFC710IbNhaw9aoIWirroCvKeNmpCt097JR3E78ORjW7I3vfwd2Z\nZfJXOnp/7JN25f78V3S50SuINuhI+mx0IY+OCugDFtOvMxSGw9ItVyKFre4i8avV\n9aKBCBm9pugqM/XYID1Tjheh0o5bQGE+Qnmkf8MCgYEAspYw2ThzFqt8NWx5Gt+b\nzO3t4fdUDmFdisxj9aY4cpowNYc9uR96hMVoPPwOgWSIFj4tSC0FBt21Pi/5dcVT\nnsg5i+hV/OTijjwxAqo7AcJMvN2GUejuTRmqVXEh9ZOigW2TS638nGslbIQLB49k\n9Q5BYCuRjAvQFoeq7s0wRck=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@karthood-app.iam.gserviceaccount.com",
+  "client_id": "107016104670607662140",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40karthood-app.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
