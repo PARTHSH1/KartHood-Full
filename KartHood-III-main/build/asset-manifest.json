@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.a0ebcb08.css",
-    "main.js": "/static/js/main.2d40a90b.js",
+    "main.css": "/static/css/main.7160f8fe.css",
+    "main.js": "/static/js/main.5087ed9f.js",
     "static/js/488.1ab54159.chunk.js": "/static/js/488.1ab54159.chunk.js",
     "static/media/TRY.png": "/static/media/TRY.807cb960568635eeb6b3.png",
     "static/media/GLS2.jpg": "/static/media/GLS2.55c1e77b59b4956fa23f.jpg",
@@ -9,12 +9,12 @@
     "static/media/GLSPhoto.png": "/static/media/GLSPhoto.cb496919a789ea4057b9.png",
     "service-worker.js": "/service-worker.js",
     "index.html": "/index.html",
-    "main.a0ebcb08.css.map": "/static/css/main.a0ebcb08.css.map",
-    "main.2d40a90b.js.map": "/static/js/main.2d40a90b.js.map",
+    "main.7160f8fe.css.map": "/static/css/main.7160f8fe.css.map",
+    "main.5087ed9f.js.map": "/static/js/main.5087ed9f.js.map",
     "488.1ab54159.chunk.js.map": "/static/js/488.1ab54159.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.a0ebcb08.css",
-    "static/js/main.2d40a90b.js"
+    "static/css/main.7160f8fe.css",
+    "static/js/main.5087ed9f.js"
   ]
 }
