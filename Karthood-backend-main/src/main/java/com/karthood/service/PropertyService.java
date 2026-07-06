@@ -59,9 +59,24 @@ public class PropertyService {
     }
 
     public Map<String, Object> getPropertyById(String id) throws ExecutionException, InterruptedException {
-        DocumentSnapshot document = firestore.collection(COLLECTION_PATH).document(id).get().get();
-        if (!document.exists()) {
+        if (isInvalidPropertyId(id)) {
             return null;
+        }
+
+        String normalizedId = id.trim();
+        DocumentSnapshot document = firestore.collection(COLLECTION_PATH).document(normalizedId).get().get();
+        if (!document.exists()) {
+            QuerySnapshot querySnapshot = firestore.collection(COLLECTION_PATH)
+                    .whereEqualTo("id", normalizedId)
+                    .limit(1)
+                    .get()
+                    .get();
+
+            if (querySnapshot.isEmpty()) {
+                return null;
+            }
+
+            document = querySnapshot.getDocuments().get(0);
         }
         return withDocumentId(document);
     }
@@ -129,5 +144,15 @@ public class PropertyService {
             return timestamp.toDate().getTime();
         }
         return 0;
+    }
+
+    private boolean isInvalidPropertyId(String id) {
+        if (id == null) {
+            return true;
+        }
+        String normalizedId = id.trim();
+        return normalizedId.isEmpty()
+                || "undefined".equalsIgnoreCase(normalizedId)
+                || "null".equalsIgnoreCase(normalizedId);
     }
 }
